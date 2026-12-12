@@ -13,6 +13,7 @@ num = int(input("Number: "))
 
 if num<10 or num>99:
 	print("Choose a 2 digit number")
+	raise SystemExit
 else:
 	print("Represent that number as the sum of two numbers a and b. Try it yourself")
 
